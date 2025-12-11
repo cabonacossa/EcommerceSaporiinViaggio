@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "nombre": "Tagliatelle al Huevo",
+        "precio": 4800,
+        "imagen": "./imagenes/tagliatelle.jpg",
+        "descripcion": "Nuestra pasta más vendida. Hecha a mano con huevos frescos.",
+        "oferta": true,
+        "precioAnterior": 6000
+    },
+    {
+        "id": 2,
+        "nombre": "Ravioles de Espinaca y Queso",
+        "precio": 8300,
+        "imagen": "./imagenes/espinaca.jpg",
+        "descripcion": "Un sabor intenso y único.",
+        "oferta": false
+    },
+    {
+        "id": 3,
+        "nombre": "Ravioles de Calabaza",
+        "precio": 8300,
+        "imagen": "./imagenes/calabaza.png",
+        "descripcion": "Suave y ahumado. Inolvidable sabor.",
+        "oferta": false
+    },
+    {
+        "id": 4,
+        "nombre": "Gnocchi de Papa",
+        "precio": 4500,
+        "imagen": "./imagenes/gnocchi.jpg",
+        "descripcion": "Suaves y listos en minutos.",
+        "oferta": false
+    },
+    {
+        "id": 5,
+        "nombre": "Filetto",
+        "precio": 2500,
+        "imagen": "./imagenes/filetto.png",
+        "descripcion": "Con hierbas de la huerta directo a tu mesa.",
+        "oferta": false
+    },
+    {
+        "id": 6,
+        "nombre": "Puerro y Roquefort",
+        "precio": 3600,
+        "imagen": "./imagenes/puerro.png",
+        "descripcion": "La suavidad del puerro, el carácter del roquefort.",
+        "oferta": false
+    }
+]
